@@ -1,0 +1,11 @@
+.env
+.env.*
+youtube_auth/
+*token*.json
+*secret*.json
+*.pem
+*.key
+__pycache__/
+*.mp4
+*.mp3
+.DS_Store
